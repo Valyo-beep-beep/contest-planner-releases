@@ -1,6 +1,6 @@
-# Contest Direction and Condition Planner — Releases
+# Contest Direction Planner & Propagation Forecast — Releases
 
-Windows installer downloads for the **Contest Direction and Condition Planner**
+Windows installer downloads for the **Contest Direction Planner & Propagation Forecast**
 by LZ2XA — a desktop app for HF contest antenna-direction planning (Cabrillo log
 analysis + VOACAP propagation + RBN/PSK reception data).
 
